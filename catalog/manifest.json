@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "https://www.mp3quran.net/api/v3/reciters?language=ar",
-  "createdAt": "2026-12-14T20:53:39.003Z",
+  "createdAt": "2026-12-21T11:49:26.001Z",
   "readers": {
     "إبراهيم الأخضر": "catalog/readers/1.html",
     "أكرم العلاقمي": "catalog/readers/10.html",
@@ -295,6 +295,7 @@
     "mp3-115-115": "catalog/mushafs/mp3-115-115.html",
     "mp3-116-117": "catalog/mushafs/mp3-116-117.html",
     "mp3-116-116": "catalog/mushafs/mp3-116-116.html",
+    "mp3-118-332": "catalog/mushafs/mp3-118-332.html",
     "mp3-118-270": "catalog/mushafs/mp3-118-270.html",
     "mp3-118-269": "catalog/mushafs/mp3-118-269.html",
     "mp3-118-120": "catalog/mushafs/mp3-118-120.html",
